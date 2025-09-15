@@ -6,7 +6,6 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { BookOpen } from 'lucide-react';
 import FavoriteButton from './components/favorite-button';
-import ScheduleTool from './components/schedule-tool';
 import { Card } from '@/components/ui/card';
 
 export function generateStaticParams() {
@@ -57,7 +56,6 @@ export default function StoryInfoPage({ params }: { params: { id: string } }) {
               ابدأ القراءة
             </Link>
           </Button>
-          <ScheduleTool story={story} />
           <FavoriteButton storyId={story.id} />
         </div>
       </div>
