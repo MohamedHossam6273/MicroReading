@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "story-1-cover",
+      "description": "Cover for 'الظل في الماء'",
+      "imageUrl": "https://picsum.photos/seed/s1/400/600",
+      "imageHint": "water shadow"
+    },
+    {
+      "id": "story-2-cover",
+      "description": "Cover for 'صدى النجوم'",
+      "imageUrl": "https://picsum.photos/seed/s2/500/500",
+      "imageHint": "starry sky"
+    },
+    {
+      "id": "story-3-cover",
+      "description": "Cover for 'حارس البستان'",
+      "imageUrl": "https://picsum.photos/seed/s3/400/550",
+      "imageHint": "garden gate"
+    },
+    {
+      "id": "story-4-cover",
+      "description": "Cover for 'مدينة الضباب'",
+      "imageUrl": "https://picsum.photos/seed/s4/600/400",
+      "imageHint": "foggy city"
+    },
+    {
+      "id": "story-5-cover",
+      "description": "Cover for 'الرحلة الأخيرة'",
+      "imageUrl": "https://picsum.photos/seed/s5/450/600",
+      "imageHint": "old ship"
+    },
+    {
+      "id": "story-6-cover",
+      "description": "Cover for 'سر الساعة الرملية'",
+      "imageUrl": "https://picsum.photos/seed/s6/400/500",
+      "imageHint": "hourglass desert"
+    }
+  ]
 }
