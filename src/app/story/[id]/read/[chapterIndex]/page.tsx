@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { stories } from '@/lib/stories';
-import ReaderUI from './components/reader-ui';
+import ReaderUI from '../components/reader-ui';
 
 export function generateStaticParams() {
   const params: { id: string; chapterIndex: string }[] = [];
